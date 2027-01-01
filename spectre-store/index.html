@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spectre — інтернет-магазин електроніки та аксесуарів</title>
+<meta name="description" content="Spectre: кабелі, перехідники, зарядні пристрої, мережеве обладнання та комплектуючі. Оплата при отриманні, бонуси з кожного замовлення.">
+<meta name="theme-color" content="#090a12">
+<script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.sp_theme)}catch(e){}</script>
+<meta property="og:title" content="Spectre — інтернет-магазин електроніки">
+<meta property="og:description" content="Кабелі, зарядки, мережеве обладнання. Оплата при отриманні, бонуси та щоденні подарунки.">
+<meta property="og:image" content="assets/logo-full.png">
+<link rel="icon" href="assets/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;600&display=swap&subset=cyrillic" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="hd"><div class="w">
+  <a class="logo" href="#/" aria-label="Spectre"><img src="assets/logo-mark.png" alt=""><img src="assets/logo-word.png" alt="Spectre"></a>
+  <form class="sr" id="sf" role="search"><input id="q" type="search" placeholder="Назва, артикул, бренд…" autocomplete="off" aria-label="Пошук товарів"><div class="sg" id="sg"></div></form>
+  <nav class="nv" aria-label="Основна навігація">
+    <a href="#/catalog"><i data-i="grid"></i><span>Каталог</span></a><a href="#/wheel"><i data-i="wheel"></i><span>Колесо</span></a><a href="#/advent"><i data-i="calendar"></i><span>Адвент</span></a>
+    <a href="#/fav"><i data-i="heart"></i><span>Обране</span><b class="bd bf"></b></a><a href="#/account"><i data-i="user"></i><span>Кабінет</span></a>
+    <a href="#/cart"><i data-i="cart"></i><span>Кошик</span><b class="bd bc"></b></a>
+  </nav>
+  <button class="tg" id="tg" data-act="theme" data-i="sun" aria-label="Змінити тему"></button>
+</div></header>
+<main id="app"></main>
+<footer class="ft"><div class="w">
+  <div><img src="assets/logo-full.png" alt="Spectre" style="height:84px;width:auto"><p>Електроніка та аксесуари з оплатою при отриманні.</p></div>
+  <div><h4>Покупцям</h4><a href="#/info/delivery">Оплата і доставка</a><a href="#/info/warranty">Гарантія та повернення</a><a href="#/info/faq">Часті запитання</a><a href="#/info/contacts">Контакти</a></div>
+  <div><h4>Магазин</h4><a href="#/info/about">Про магазин</a><a href="#/info/privacy">Політика конфіденційності</a><a href="#/info/offer">Публічна оферта</a><a href="#/info/terms">Умови використання</a></div>
+  <div class="cp2">© <span id="yr"></span> Spectre. <a href="mailto:maxlapajr2@gmail.com" style="display:inline">maxlapajr2@gmail.com</a></div>
+</div></footer>
+<nav class="bn" aria-label="Мобільна навігація">
+  <a href="#/"><i data-i="home"></i>Головна</a><a href="#/catalog"><i data-i="grid"></i>Каталог</a><a href="#/wheel"><i data-i="wheel"></i>Колесо</a>
+  <a href="#/cart"><i data-i="cart"></i>Кошик<b class="bd bc"></b></a><a href="#/account"><i data-i="user"></i>Кабінет</a>
+</nav>
+<a class="cbar" id="cbar" href="#/compare"></a>
+<div class="toast" id="toast" role="status"></div>
+<script>document.getElementById('yr').textContent=new Date().getFullYear()</script>
+<script src="assets/app.js"></script>
+</body>
+</html>
